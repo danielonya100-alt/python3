@@ -1,0 +1,15 @@
+# entry print
+print("1. for addition")
+print("2. for sunbtraction")
+operator = int(input("Enter an arithemetic sign: "))
+
+print("____if satement____")
+if operator:
+    number1 = int(input("Enter a number: "))
+    number2 = int(input("Enter another number: "))
+    if operator == 1:
+        print(number1 + number2)
+    elif operator ==2:
+        print(number1 - number2)
+    else:
+        print("no result")
